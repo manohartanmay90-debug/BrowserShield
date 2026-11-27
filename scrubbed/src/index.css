@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #FAF9F6;
+}
+
+body {
+  font-family: 'Inter', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background: #FAF9F6;
+  color: #141413;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: #DBEAFE;
+  color: #1E40AF;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #F3F2EE;
+}
+::-webkit-scrollbar-thumb {
+  background: #D0CFC9;
+  border-radius: 2px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A8A69F;
+}
+
+.swiss-hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 0;
+}
+
+.swiss-diff-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+}
+
+.swiss-spec-row {
+  display: grid;
+  grid-template-columns: 88px 260px 1fr;
+  gap: 32px;
+  align-items: start;
+}
+
+@media (max-width: 760px) {
+  .nav-links-desktop {
+    display: none !important;
+  }
+  .nav-hamburger {
+    display: flex !important;
+  }
+}
+
+@media (max-width: 960px) {
+  .swiss-hero-grid {
+    grid-template-columns: 1fr;
+  }
+  .swiss-hero-left {
+    border-right: none !important;
+    border-bottom: 1px solid #E4E2DC;
+    padding: 40px 20px !important;
+  }
+  .swiss-hero-right {
+    padding: 32px 20px !important;
+  }
+  .swiss-diff-grid {
+    grid-template-columns: 1fr;
+  }
+  .swiss-diff-left {
+    border-right: none !important;
+    border-bottom: 1px solid #E4E2DC;
+  }
+  .swiss-spec-row {
+    grid-template-columns: 56px 1fr;
+    gap: 12px 20px;
+  }
+  .swiss-spec-detail {
+    grid-column: 2;
+  }
+}
