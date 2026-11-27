@@ -1,0 +1,12 @@
+{
+  "name": "hack2skill-project",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix scrubbed\" \"npx tsx server/index.ts\"",
+    "start": "node server/index.js"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.7"
+  }
+}
